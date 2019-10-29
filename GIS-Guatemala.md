@@ -18,6 +18,4 @@
      * Geoservice OGC:WMS: http://ihp-wins.unesco.org/geoserver/geonode/ows
      * Geoservice OGC:WFS: http://ihp-wins.unesco.org/geoserver/geonode/wfs
      * Geoservice OGC:WMS: http://ihp-wins.unesco.org/geoserver/geonode/wms
-
-
      
