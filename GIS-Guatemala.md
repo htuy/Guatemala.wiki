@@ -1,4 +1,4 @@
-# WMS
+# WMS / WFS
 
 ***
 
@@ -9,3 +9,7 @@
      * Landsat 2010: http://ide.segeplan.gob.gt/cgi-bin/mapserv.exe?map=/ot_web/landsat.map&SERVICE=WMS&
      * Relieve: http://ide.segeplan.gob.gt/cgi-bin/mapserv.exe?map=/ot_web/ot_hill_tile.map
      * Hojas cartográficas: http://ide.segeplan.gob.gt/cgi-bin/mapserv.exemap=/ot_web/WMS/hojas_cartograficas.map&SERVICE=WMS& 
+
+* ### [Geoportal](http://ideg.segeplan.gob.gt/geoportal/)
+
+     * WMS: http://ideg.segeplan.gob.gt/geoserver/wms?service=wms
