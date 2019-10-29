@@ -15,8 +15,9 @@
 
 ## [UNESCO-IHP](http://ihp-wins.unesco.org/layers/geonode:wpdxguatemala_2017_03_15t4_44_53_last/metadata_detail)
 
-     * WMS: http://ihp-wins.unesco.org/geoserver/geonode/ows
-     * WFS: http://ihp-wins.unesco.org/geoserver/geonode/wfs
-     * WMS: http://ihp-wins.unesco.org/geoserver/geonode/wms
+     * Geoservice OGC:WMS: http://ihp-wins.unesco.org/geoserver/geonode/ows
+     * Geoservice OGC:WFS: http://ihp-wins.unesco.org/geoserver/geonode/wfs
+     * Geoservice OGC:WMS: http://ihp-wins.unesco.org/geoserver/geonode/wms
+
 
      
