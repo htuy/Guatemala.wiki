@@ -1,4 +1,4 @@
-# WMS - Guatemala
+# WMS
 
 ***
 
